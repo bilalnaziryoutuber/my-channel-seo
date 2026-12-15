@@ -22,7 +22,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 75000,
+        "view_count": 76000,
         "tags": [],
         "description": "",
         "status": "active",
@@ -54,7 +54,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 23000,
+        "view_count": 24000,
         "tags": [],
         "description": "",
         "status": "active",
@@ -134,14 +134,30 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 39000,
+        "view_count": 40000,
         "tags": [],
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 11
+        "duration": 11,
+        "seo": {
+            "title": "Hassan Se Prank Ho Gaya Funny Video #shorts",
+            "description": "Is funny short video mein Hassan ke sath ek mazedar prank ho gaya. Dekhiye yeh viral short clip aur enjoy karein. Aapko yeh video zaroor pasand aayegi.",
+            "keywords": [
+                "hassan prank",
+                "funny video",
+                "viral shorts",
+                "prank short",
+                "desi vlog",
+                "trending pakistan"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:27.564190Z",
+            "model": "gemini-3.6-flash",
+            "source_tags": []
+        }
     },
     "q0brfuv_pjA": {
         "original_title": "Ye kaya kar diya papa ne 🤔😱 #shortvideo #viralshorts #shortsfeed #shorts #viral",
@@ -166,14 +182,30 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 3600,
+        "view_count": 3700,
         "tags": [],
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 22
+        "duration": 22,
+        "seo": {
+            "title": "Hassan ko papa se padi maar #viralshorts",
+            "description": "Hassan ko papa se maar kyon padi? Dekhiye is funny desi video mein poori sachai.",
+            "keywords": [
+                "funny video",
+                "trending pakistan",
+                "desi",
+                "hindi",
+                "urdu",
+                "viral shorts"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:07.404315Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "PHUYNHewQgk": {
         "original_title": "Ag kon gita 🤔 #shortvideo #viralshorts #shortsfeed #shorts #viral",
@@ -231,7 +263,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 8000,
+        "view_count": 8100,
         "tags": [],
         "description": "",
         "status": "active",
@@ -327,7 +359,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 3700,
+        "view_count": 3800,
         "tags": [],
         "description": "",
         "status": "active",
@@ -375,7 +407,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 5500,
+        "view_count": 5600,
         "tags": [],
         "description": "",
         "status": "active",
@@ -472,7 +504,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 41000,
+        "view_count": 42000,
         "tags": [],
         "description": "",
         "status": "active",
@@ -552,7 +584,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 9800,
+        "view_count": 9900,
         "tags": [],
         "description": "",
         "status": "active",
@@ -879,7 +911,7 @@
         "tags": [],
         "description": "",
         "status": "active",
-        "missing_count": 1,
+        "missing_count": 2,
         "last_refreshed": "2000-01-01",
         "seo_refresh_pending": false
     },
@@ -1026,7 +1058,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 5,
         "seo": {
             "title": "Motorcycle ki chabi kis ne band ki #viral shorts",
             "description": "Motorcycle ki chabi achanak kisne band ki? Yeh funny video aapko hasa degi. Watch this trending desi short now.",
@@ -1044,7 +1075,8 @@
             "updated_at": "2026-12-14T08:30:30.836515Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 5
     },
     "rX3SymHZdyQ": {
         "original_title": "Mama mama bappan gadi Kaya",
@@ -1238,9 +1270,26 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 5
+        "duration": 5,
+        "seo": {
+            "title": "Motorcycle koi start kar de ga #viralshorts",
+            "description": "Motorcycle start nahi ho rahi aur sabhi pareshan hain. Dekhiye aage kya hota hai is funny video mein.",
+            "keywords": [
+                "motorbike story",
+                "motorcycle stories",
+                "viral shorts",
+                "funny video",
+                "vlog",
+                "hindi",
+                "urdu"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:45.994199Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "wfbR3_sEacY": {
         "original_title": "Bike 🛵ki kon si cheez khrab hi 🤔 #shortvideo #viralshorts #shortsfeed #viral #shorts",
@@ -1985,7 +2034,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 5,
         "seo": {
             "title": "Bike kyun start nahi hoti #viralshorts",
             "description": "Yeh funny video dekhiye jab motorcycle start nahi hoti. Desi vlog style mein ek amusing moment capture kiya gaya hai.",
@@ -2003,7 +2051,8 @@
             "updated_at": "2026-12-14T08:30:48.370917Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 5
     },
     "2kGMDuSFmEk": {
         "original_title": "Greeb bachi 🧖🏼‍♀️ko keyu mara 🤔😱 #shortvideo #viralshorts #shortsfeed #shorts #viral",
@@ -3140,7 +3189,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 5,
         "seo": {
             "title": "Bacho ke sath ki masti #viralshorts",
             "description": "Bacho ke sath ki gayi mazedaar masti is video mein dekhein. Yeh ek desi aur funny vlog hai.",
@@ -3158,7 +3206,8 @@
             "updated_at": "2026-12-14T08:30:44.882774Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 5
     },
     "0Nj4pQtspRA": {
         "original_title": "Motercycle 🛵khrab start ni hoti 🤔 #shortvideo #viralshorts #shortsfeed #shorts #viral",
@@ -3239,7 +3288,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 6,
         "seo": {
             "title": "Kaya bike start ni ho rahi #viral shorts",
             "description": "Kya aapki bike start nahi ho rahi hai? Dekhiye is desi vlog mein kya hua. Ek aur mazedaar viral video.",
@@ -3257,7 +3305,8 @@
             "updated_at": "2026-12-14T08:30:30.836515Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 6
     },
     "BrsP9fq3goI": {
         "original_title": "14 August 🇵🇰All YouTube family ko Mubarak ho 🥳🧐 #shortvideo #viralshorts #shortsfeed #shorts",
@@ -3271,9 +3320,25 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 10
+        "duration": 10,
+        "seo": {
+            "title": "14 August Mubarak YouTube Family #viralshorts",
+            "description": "Independence Day ki sabhi YouTube family members ko bohot mubarak ho. 14 August ka yeh special short video zaroor dekhein. Apne doston ke sath share karein.",
+            "keywords": [
+                "14 august mubarak",
+                "independence day short",
+                "trending pakistan",
+                "viral shorts",
+                "youtube family",
+                "pakistan short"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:27.564190Z",
+            "model": "gemini-3.6-flash",
+            "source_tags": []
+        }
     },
     "d0pi9sqm0xo": {
         "original_title": "Motorcycle 🛵start chal hoi khrab 🤔 #shortvideo #viralshorts #shortsfeed #shorts #viral",
@@ -3644,7 +3709,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 52,
         "seo": {
             "title": "Happy birthday kaya mila gift #viral shorts",
             "description": "Dekhiye happy birthday par kya mila gift. Ye ek mazedaar vlog hai jo aapko pasand aayega. Watch this trending desi video now.",
@@ -3662,7 +3726,8 @@
             "updated_at": "2026-12-14T08:30:30.836515Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 52
     },
     "PHdhEnZT6jU": {
         "original_title": "Motorcycle 🛵ko kaya howa🤔 #shortvideo #viralshorts #shortsfeed #viral #shorts",
@@ -3839,7 +3904,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 6,
         "seo": {
             "title": "Kaya motorcycle ease chalti hi #viral shorts",
             "description": "Kya motorcycle aise hi chalti hai? Dekhiye yeh interesting bike moment. Trending desi video in hindi and urdu.",
@@ -3857,7 +3921,8 @@
             "updated_at": "2026-12-14T08:30:30.836515Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 6
     },
     "1-ci3ks_WMQ": {
         "original_title": "Motorcycle 🛵Khrab start ho ja 🤔 #shortvideo #viralshorts #shortsfeed #viral #shorts",
@@ -4000,9 +4065,25 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 11
+        "duration": 11,
+        "seo": {
+            "title": "Hassan Ne Kiya Kaam Kharab #funnyvideo",
+            "description": "Dekhiye Hassan ne kaunsa kaam kharab kar diya is funny video mein. Yeh trending short zaroor dekhein aur friends ke sath share karein. Aapko yeh clip zaroor pasand aayegi.",
+            "keywords": [
+                "hassan video",
+                "funny video",
+                "viral shorts",
+                "kaam kharab short",
+                "desi shorts",
+                "reels"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:27.564190Z",
+            "model": "gemini-3.6-flash",
+            "source_tags": []
+        }
     },
     "faIt-E5JFI0": {
         "original_title": "Kaya bike start nai hoti 🤔😱 #shortvideo #viralshort #shortsfeed #shorts #viral",
@@ -5015,9 +5096,26 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 4
+        "duration": 4,
+        "seo": {
+            "title": "Yeh bike kaise kharab ho gayi #viralshorts",
+            "description": "Achanak se raste mein yeh bike kharab ho gayi. Dekhiye is funny vlog ka agla scene.",
+            "keywords": [
+                "motorbike story",
+                "motorcycle stories",
+                "viral shorts",
+                "trending pakistan",
+                "funny video",
+                "vlog",
+                "desi"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:45.994199Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "9UemfHrsJkU": {
         "original_title": "motercycle 🏍️new li hi kaya 🤔 #shortsvideo #viralshot #shotsfeed #shorts #viral",
@@ -5500,9 +5598,27 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 5
+        "duration": 5,
+        "seo": {
+            "title": "Motorcycle start kyu nahi ho rahi #viralshorts",
+            "description": "Kya hi ye motorcycle start ni ho rahi is funny desi video me. Dekhiye is problem ka kya hua. Don't forget to like!",
+            "keywords": [
+                "motorcycle start",
+                "viral shorts",
+                "trending pakistan",
+                "funny video",
+                "vlog",
+                "hindi",
+                "urdu",
+                "desi"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:12.474307Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "1IkhZKaJ40A": {
         "original_title": "papa ne Hassan 🕺ko banaya paga🤔l  #shortsvideo #viralshot #shotsfeed #shorts #viral",
@@ -5778,7 +5894,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 5,
         "seo": {
             "title": "Motorcycle kyun start nahi hui #viralshorts",
             "description": "Jab motorcycle start na ho toh kya hota hai? Yeh ek funny video hai jo desi vlog style mein banayi gayi hai.",
@@ -5796,7 +5911,8 @@
             "updated_at": "2026-12-14T08:30:48.370917Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 5
     },
     "tw0KdiNu2kI": {
         "original_title": "kaya Hi ye 70cd bike 🏍️start ni Hoti 🤔 #shortsvideo #viralshot #shotsfeed #viral #shorts",
@@ -5970,9 +6086,26 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 6
+        "duration": 6,
+        "seo": {
+            "title": "Ek bike aur 5 sawariyan start hogi #viralshorts",
+            "description": "Ek bike par 5 sawariyan baith gayi hain. Kya yeh bike start ho payegi? Watch this funny desi vlog moment.",
+            "keywords": [
+                "motorbike story",
+                "motorcycle stories",
+                "viral shorts",
+                "funny video",
+                "desi",
+                "reels",
+                "urdu"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:45.994199Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "P87emIPloGo": {
         "original_title": "Bechari Bike 🏍️Ka Imtihan Start Hogi Ya Nahi🤔 #shotsfeed #viralshorts #shortsvide #shorts #viral",
@@ -6132,7 +6265,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 5,
         "seo": {
             "title": "Greeb ki motorcycle kyu ruki #viralshorts",
             "description": "Greeb ki motorcycle achanak kyun ruki? Dekhiye yeh interesting motorbike story desi style mein. Like aur share karein.",
@@ -6150,7 +6282,8 @@
             "updated_at": "2026-12-14T08:30:15.499818Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 5
     },
     "79X8znDc8oM": {
         "original_title": "Start ni Hoti 🤔kaya Hi ye motorcycle 🏍️ #shotsfeed #shortsvideo #viralshot #shorts #viral #ytshorts",
@@ -6199,7 +6332,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 5,
         "seo": {
             "title": "Kooler ke sath greeb ki bike #viralshorts",
             "description": "Dekhiye cooler ke sath greeb ki yeh anokhi bike. Yeh ek desi aur viral video hai.",
@@ -6217,7 +6349,8 @@
             "updated_at": "2026-12-14T08:30:44.882774Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 5
     },
     "3LuxMVEY6Xo": {
         "original_title": "kaya hi ye bike 🏍️bari viral hoti hi 🤔 #shortsfeed #shortsvideo #viralshot #shorts #viral",
@@ -6282,7 +6415,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 5,
         "seo": {
             "title": "Bike kyun nahi hoti start #viralshorts",
             "description": "Bike kyun nahi hoti start? Dekhiye yeh funny motorbike story desi style mein. Like and subscribe for more viral shorts.",
@@ -6300,7 +6432,8 @@
             "updated_at": "2026-12-14T08:30:15.499818Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 5
     },
     "bPsxQv47saU": {
         "original_title": "start ni Hoti 🤔 kaya hi ye bike 🏍️ #shortsfeed #viralshot #shortsvideo #shorts #viral",
@@ -6606,7 +6739,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 8,
         "seo": {
             "title": "Uncle ko bike ne pagal kiya #viralshorts",
             "description": "Watch this funny video of an uncle dealing with a bike issue. Ek desi vlog jismein bike start karne ka struggle dikhaya gaya hai.",
@@ -6624,7 +6756,8 @@
             "updated_at": "2026-12-14T08:30:48.370917Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 8
     },
     "WhL-c2Sqmp4": {
         "original_title": "Ye bike 🏍️atni varil keyu Hoti 🤔 #shortsfeed #viralshot #shortsvideo #viral #shorts #ytshorts",
@@ -6656,7 +6789,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 4,
         "seo": {
             "title": "Kya aap ye bike chalana chahenge #viralshorts",
             "description": "Kya aap aisi unique bike chalana chahenge? Yeh ek mazedaar aur viral desi video hai.",
@@ -6674,7 +6806,8 @@
             "updated_at": "2026-12-14T08:30:44.882774Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 4
     },
     "4vizqQ0_wGo": {
         "original_title": "Aapki favorite bike kaunsi hai? 🏍️❤️Price guess karein? 💰🤔 #shortsfeed #shorts #viralshot #viral",
@@ -6932,9 +7065,25 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 5
+        "duration": 5,
+        "seo": {
+            "title": "Greeb ki bike chalegi kya? #viralshorts",
+            "description": "Dekhiye kya greeb ki bike start hogi ya nahi. Yeh ek desi vlog video hai jismein mazedaar moment hai.",
+            "keywords": [
+                "bike start",
+                "motorbike story",
+                "motorcycle stories",
+                "viral shorts",
+                "desi vlog",
+                "hindi"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:07.404315Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "tAudPdAV9ro": {
         "original_title": "greeb bacho ka Papa bike 🏍️khrab 🤔 #shortsvideo #shotsfeed #viralshot #shorts #viral",
@@ -7550,7 +7699,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 9,
         "seo": {
             "title": "Ye Lays chips kaun khayega #viralshorts",
             "description": "Yeh funny video ek mazedaar moment dikhati hai chips ke baare mein. Desi style vlog jo aapko hasa dega.",
@@ -7568,7 +7716,8 @@
             "updated_at": "2026-12-14T08:30:48.370917Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 9
     },
     "K0CsROEt3Qk": {
         "original_title": "bike 🏍️ho gai sai 🤔 #shortvideos #shotsfeed #viralshot #shorts #viral",
@@ -7811,9 +7960,26 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 5
+        "duration": 5,
+        "seo": {
+            "title": "Park mein bike kharab ho gayi #viralshorts",
+            "description": "Park mein bike kharab ho gayi aur funny scene ban gaya. Yeh ek desi vlog short hai. Watch till the end for desi comedy.",
+            "keywords": [
+                "motorbike story",
+                "motorcycle stories",
+                "viral shorts",
+                "trending pakistan",
+                "funny video",
+                "vlog",
+                "desi"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:45.994199Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "zrWVA-k-wxY": {
         "original_title": "Baba Ji Ne Kamal Kar Diya! 😱🐥 SubhanAllah #shorts",
@@ -7859,9 +8025,27 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 12
+        "duration": 12,
+        "seo": {
+            "title": "Bacho ne papa ko hara diya #viralshorts",
+            "description": "Bacho ne papa ko hara diya is funny desi video me. Dekhiye yeh mazedaar muqabla jo aapko pasand aayega. Subscribe for more!",
+            "keywords": [
+                "bacho ne papa ko hara diya",
+                "viral shorts",
+                "trending pakistan",
+                "funny video",
+                "vlog",
+                "hindi",
+                "urdu",
+                "desi"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:12.474307Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "YMBAn_rKIUo": {
         "original_title": "ye kaya lag gaya Papa ko 🤔😂 #shorts #viral #viralvideos #shots #trending #youtuber #shortsfeed",
@@ -8182,9 +8366,25 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 6
+        "duration": 6,
+        "seo": {
+            "title": "Papa ke sath kya hua? #viralshorts",
+            "description": "Jaaniye papa ke sath kya hua is funny video mein. Yeh ek trending desi vlog shorts hai.",
+            "keywords": [
+                "trending pakistan",
+                "funny video",
+                "desi",
+                "reels",
+                "viral shorts",
+                "vlog"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:07.404315Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "N4c7wfUpefs": {
         "original_title": "Hassan ko papa ni lekar geye 😂 #shorts #viralshot #shortsvideo #funny #shotsfeed #youtubeshorts",
@@ -8279,9 +8479,25 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 10
+        "duration": 10,
+        "seo": {
+            "title": "Yeh kya hua bike ko? Hassan ke papa #viralshorts",
+            "description": "Hassan ke papa ki bike ko achanak kya ho gaya? Dekhiye is desi vlog ka yeh naya kissa.",
+            "keywords": [
+                "bike start",
+                "motorbike story",
+                "motorcycle stories",
+                "desi",
+                "vlog",
+                "viral shorts"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:07.404315Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "geZhmclz4js": {
         "original_title": "Papa ki bike 🏍️ne Kiya preshan 🤔 #shotsfeed #viralshot #shortsvideo #reels #shorts #youtuber",
@@ -9009,7 +9225,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 7,
         "seo": {
             "title": "Greeb bacho ko free me mila jhula #viralshorts",
             "description": "Greeb bacho ko free mein jhula mila jise dekh kar sab khush ho gaye. Yeh ek desi vlog hai.",
@@ -9027,7 +9242,8 @@
             "updated_at": "2026-12-14T08:30:44.882774Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 7
     },
     "zhzZLO-xYHI": {
         "original_title": "bike 🏍️ start ni hoi Hassan ki 🤔 #shortsfeed #viralshot #shortvideo #shorts #youtuber #reels",
@@ -9089,9 +9305,27 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 10
+        "duration": 10,
+        "seo": {
+            "title": "Sab ko dara diya ye kya hua #viralshorts",
+            "description": "Achanak sab ko kaise daraya gaya is funny video me. Yeh ek mazedaar desi moment hai. Like aur share karein!",
+            "keywords": [
+                "sab ko dara diya",
+                "viral shorts",
+                "trending pakistan",
+                "funny video",
+                "vlog",
+                "hindi",
+                "urdu",
+                "desi"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:12.474307Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "8DIIpZ-W1Ck": {
         "original_title": "Everyone's knowledge has been cancelled 🤔 #funny #comedy #youtubeshorts #shorts #trending",
@@ -9398,7 +9632,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 7,
         "seo": {
             "title": "Greeb bacho ko kiya khush #viralshorts",
             "description": "Dekhiye kaise greeb bacho ko khush kiya gaya. Yeh ek desi vlog video hai jismein pyaar aur khushi baanti gayi.",
@@ -9416,7 +9649,8 @@
             "updated_at": "2026-12-14T08:30:44.882774Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 7
     },
     "kkl44mIWKHo": {
         "original_title": "greeb bacho ki gari ayi 🤔 #shortsfeed #viralshorts #ytshorts #youtuber #reels",
@@ -9512,9 +9746,26 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 6
+        "duration": 6,
+        "seo": {
+            "title": "Road par ruki bike ki kahani #viralshorts",
+            "description": "Road par bike rukhne ke baad ek funny situation create ho gayi. Enjoy this trending desi short video.",
+            "keywords": [
+                "motorbike story",
+                "motorcycle stories",
+                "viral shorts",
+                "funny video",
+                "vlog",
+                "desi",
+                "urdu"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:45.994199Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "TkWqtiv45bA": {
         "original_title": "Hassan ke sath parnk 🤔 #shotsfeed #viralshot #shotsvideo #funny #shots #youtuber",
@@ -9742,7 +9993,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 16,
         "seo": {
             "title": "Live problem aayi hai aaj #viral shorts",
             "description": "Live stream mein aayi ek badi problem. Yeh funny video dekhiye aur jaaniye kya hua. Trending reels and shorts for everyone.",
@@ -9760,7 +10010,8 @@
             "updated_at": "2026-12-14T08:30:30.836515Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 16
     },
     "Ns2x2d9qWUw": {
         "original_title": "Hassan Paracha is live!",
@@ -10327,9 +10578,27 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 5
+        "duration": 5,
+        "seo": {
+            "title": "Greeb ki bike ko ye kya hua #viralshorts",
+            "description": "Dekhiye greeb ki bike ko achanak kya ho gaya. Ek interesting desi vlog moment jo aapko hasa dega. Watch till the end!",
+            "keywords": [
+                "greeb ki bike",
+                "viral shorts",
+                "trending pakistan",
+                "funny video",
+                "vlog",
+                "hindi",
+                "urdu",
+                "desi"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:12.474307Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "eALzc23qVTE": {
         "original_title": "Greeb ki bike 🏍️ bus ke neche 🤔 #shotsfeed #viralshots #shotsvideo #youtuber #shots #reels",
@@ -10684,7 +10953,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 15,
         "seo": {
             "title": "Hassan ke papa aur drone camera #viralshorts",
             "description": "Enjoy this funny comedy video featuring Hassan ke papa and a new drone camera. Ek entertaining desi vlog jo aapko pasand aayega.",
@@ -10702,7 +10970,8 @@
             "updated_at": "2026-12-14T08:30:48.370917Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 15
     },
     "5DIBRK3A844": {
         "original_title": "Papa Running path 1full😂😂😂 funny|Hassan ke papa #shotsfeed #shots #funny #viralshort #comedy #vilog",
@@ -11363,9 +11632,25 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 5
+        "duration": 5,
+        "seo": {
+            "title": "Hassan ki bike ka kya scene hai? #viralshorts",
+            "description": "Hassan ki bike start hogi ya nahi? Dekhiye is interesting motorcycle story mein.",
+            "keywords": [
+                "motorbike story",
+                "motorcycle stories",
+                "bike start",
+                "hindi",
+                "urdu",
+                "viral shorts"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:07.404315Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        }
     },
     "xCNvy-DH2i8": {
         "original_title": "Hassan ka Bloon 🎈kis ne pakra 🤔#youtuber #ytshorts #shotsfeed #viralshort #shotsvideo #reels #shots",
@@ -12763,7 +13048,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 5,
         "seo": {
             "title": "Hassan ko ball kon karwayega #viralshorts",
             "description": "Hassan ko ball kon karwayega is fun desi video mein dekhiye. Yeh trending shorts aapke liye hai. Enjoy this funny moment.",
@@ -12781,7 +13065,8 @@
             "updated_at": "2026-12-14T08:30:15.499818Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 5
     },
     "ACDdY0S-MKQ": {
         "original_title": "dosto battao kia mehak ny theak kia#shortsfeed #youtubeshorts #ytshorts",
@@ -12797,7 +13082,6 @@
         "missing_count": 0,
         "last_refreshed": "2026-12-14",
         "seo_refresh_pending": false,
-        "duration": 31,
         "seo": {
             "title": "Dosto batao kya Mehak ne theek kiya #viralshorts",
             "description": "Dosto batao kya Mehak ne theek kiya is desi vlog mein. Yeh funny video aapko zaroor hasayegi. Share your thoughts in comments.",
@@ -12815,7 +13099,8 @@
             "updated_at": "2026-12-14T08:30:15.499818Z",
             "model": "gemini-3.5-flash-lite",
             "source_tags": []
-        }
+        },
+        "duration": 31
     },
     "s9o8q4m2aBI": {
         "original_title": "papa ki bike 🏍️ start ni ho Rahi #youtubeshorts #ytshorts #shortsfeed #viralshort #trending",
@@ -13574,9 +13859,25 @@
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01",
+        "last_refreshed": "2026-12-15",
         "seo_refresh_pending": false,
-        "duration": 14
+        "duration": 14,
+        "seo": {
+            "title": "Papa Ke Sath Kya Hua Funny Video #viralshorts",
+            "description": "Dekhiye papa ke sath kya hua is funny family moment short video mein. Yeh desi short video zaroor enjoy karein. Apni family ke sath share karein.",
+            "keywords": [
+                "family funny moments",
+                "papa ke sath funny",
+                "viral shorts",
+                "desi funny video",
+                "reels",
+                "urdu short"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:27.564190Z",
+            "model": "gemini-3.6-flash",
+            "source_tags": []
+        }
     },
     "RTCGw8CbbHM": {
         "original_title": "Kaya Hassan ne Cake khya#shortvideo #viralvideo #shotsfeed #funny ",
@@ -14102,7 +14403,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 90000,
+        "view_count": 91000,
         "tags": [],
         "description": "",
         "status": "active",
@@ -14134,7 +14435,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 33000,
+        "view_count": 34000,
         "tags": [],
         "description": "",
         "status": "active",
@@ -14199,7 +14500,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 23000,
+        "view_count": 24000,
         "tags": [],
         "description": "",
         "status": "active",
@@ -14263,7 +14564,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 264,
+        "view_count": 286,
         "tags": [],
         "description": "",
         "status": "active",
@@ -14279,7 +14580,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 28000,
+        "view_count": 29000,
         "tags": [],
         "description": "",
         "status": "active",
@@ -14295,7 +14596,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 6600,
+        "view_count": 7100,
         "tags": [],
         "description": "",
         "status": "active",
@@ -14329,7 +14630,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 1300,
+        "view_count": 1700,
         "tags": [],
         "description": "",
         "status": "active",
@@ -14361,7 +14662,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "view_count": 30000,
+        "view_count": 34000,
         "tags": [],
         "description": "",
         "status": "active",
@@ -14377,13 +14678,14 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "duration": 13,
-        "view_count": 13000,
+        "view_count": 26000,
         "tags": [],
         "description": "",
         "status": "active",
         "missing_count": 0,
-        "last_refreshed": "2000-01-01"
+        "last_refreshed": "2000-01-01",
+        "seo_refresh_pending": false,
+        "duration": 13
     },
     "9Of1IxGj99w": {
         "original_title": "Hassan ka badla! 🚴‍♂️🔥 #shortvideo #viralshorts #shortsfeed #shorts #viral #cycle",
@@ -14392,8 +14694,7 @@
         "published_at": null,
         "upload_date": null,
         "duration_seconds": null,
-        "duration": 18,
-        "view_count": 726,
+        "view_count": 1200,
         "tags": [],
         "description": "",
         "status": "active",
@@ -14415,6 +14716,104 @@
             "prompt_version": 1,
             "updated_at": "2026-12-14T08:30:15.499818Z",
             "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        },
+        "seo_refresh_pending": false,
+        "duration": 18
+    },
+    "dczEHrRKQBI": {
+        "original_title": "Kaya Hassan ko bike 🛵ka jula mile ga 🤔 #shortvideo #viralshorts #shortsfeed #shorts #viral",
+        "seo_history": [],
+        "last_synced": null,
+        "published_at": null,
+        "upload_date": null,
+        "duration_seconds": null,
+        "duration": 13,
+        "view_count": 89,
+        "tags": [],
+        "description": "",
+        "status": "active",
+        "missing_count": 0,
+        "last_refreshed": "2000-01-01"
+    },
+    "QJF4VHoM6gk": {
+        "original_title": "Hassan ko mar pari 🤔🧙‍♂️ #shortvideo #viralshorts #shortsfeed #shorts #viral",
+        "seo_history": [],
+        "last_synced": null,
+        "published_at": null,
+        "upload_date": null,
+        "duration_seconds": null,
+        "duration": 12,
+        "view_count": 913,
+        "tags": [],
+        "description": "",
+        "status": "active",
+        "missing_count": 0,
+        "last_refreshed": "2000-01-01"
+    },
+    "DQ1ucBe0gq4": {
+        "original_title": "Hassan ko Kaya mila 🤔🧙‍♂️ #shortvideo #viralshorts #shortsfeed #viral #shorts",
+        "seo_history": [],
+        "last_synced": null,
+        "published_at": null,
+        "upload_date": null,
+        "duration_seconds": null,
+        "duration": 11,
+        "view_count": 6500,
+        "tags": [],
+        "description": "",
+        "status": "active",
+        "missing_count": 0,
+        "last_refreshed": "2026-12-15",
+        "seo": {
+            "title": "Hassan ko kya mila dekho #viralshorts",
+            "description": "Hassan ko kya mila is mysterious aur funny video me. Dekhiye aage kya hota hai is desi vlog me. Share your thoughts!",
+            "keywords": [
+                "hassan ko kya mila",
+                "viral shorts",
+                "trending pakistan",
+                "funny video",
+                "vlog",
+                "hindi",
+                "urdu",
+                "desi"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:41:12.474307Z",
+            "model": "gemini-3.5-flash-lite",
+            "source_tags": []
+        },
+        "seo_refresh_pending": false
+    },
+    "0g_eDeA0IHo": {
+        "original_title": "Hassan ki bhan new short🤔❤️✨#trendingshorts #shorts feed #viralvideo #shorts #viral",
+        "seo_history": [],
+        "last_synced": null,
+        "published_at": null,
+        "upload_date": null,
+        "duration_seconds": null,
+        "duration": 19,
+        "view_count": 1600,
+        "tags": [],
+        "description": "",
+        "status": "active",
+        "missing_count": 0,
+        "last_refreshed": "2026-12-15",
+        "seo": {
+            "title": "Hassan Ki Behan Ka New Short Video #viralshorts",
+            "description": "Hassan ki behan ka yeh new short video zaroor dekhein. Aapko yeh trending clip zaroor pasand aayegi. Share karein aur enjoy karein!",
+            "keywords": [
+                "hassan ki behan",
+                "viral shorts",
+                "trending video",
+                "desi short",
+                "funny short",
+                "reels",
+                "youtube shorts 2025"
+            ],
+            "prompt_version": 1,
+            "updated_at": "2026-12-15T14:38:27.564190Z",
+            "model": "gemini-3.6-flash",
             "source_tags": []
         },
         "seo_refresh_pending": false
